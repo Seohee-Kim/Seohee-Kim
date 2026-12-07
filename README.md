@@ -8,16 +8,14 @@ Coming soon.
 
 <br>
 
-## 💪 Skills
-
-### Languages
+#### Languages
 
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white">
   <img alt="SQL" src="https://img.shields.io/badge/SQL-6B7280?style=flat-square">
 </p>
 
-### Tracking & APIs
+#### Tracking & APIs
 
 <p>
   <img alt="Google Analytics 4" src="https://img.shields.io/badge/Google%20Analytics%204-E37400?style=flat-square&amp;logo=googleanalytics&amp;logoColor=white">
@@ -25,16 +23,14 @@ Coming soon.
   <img alt="Media APIs" src="https://img.shields.io/badge/Media%20APIs-6B7280?style=flat-square">
 </p>
 
-Media APIs: Meta, Google Ads, Kakao, TikTok, Naver.
-
-### Databases & Warehouses
+#### Databases & Warehouses
 
 <p>
   <img alt="BigQuery" src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&amp;logo=googlebigquery&amp;logoColor=white">
   <img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&amp;logo=duckdb&amp;logoColor=black">
 </p>
 
-### BI & Dashboards
+#### BI & Dashboards
 
 <p>
   <img alt="Looker" src="https://img.shields.io/badge/Looker-4285F4?style=flat-square&amp;logo=looker&amp;logoColor=white">
@@ -42,14 +38,14 @@ Media APIs: Meta, Google Ads, Kakao, TikTok, Naver.
   <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&amp;logo=streamlit&amp;logoColor=white">
 </p>
 
-### Cloud & Deployment
+#### Cloud & Deployment
 
 <p>
   <img alt="Cloud Run" src="https://img.shields.io/badge/Cloud%20Run-6B7280?style=flat-square">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-6172FF?style=flat-square&amp;logo=docker&amp;logoColor=white">
 </p>
 
-### Deep Learning
+#### Deep Learning
 
 <p>
   <img alt="Computer Vision" src="https://img.shields.io/badge/Computer%20Vision-111F68?style=flat-square&amp;logo=yolo&amp;logoColor=white">
