@@ -17,32 +17,41 @@ Coming soon.
   <img alt="SQL" src="https://img.shields.io/badge/SQL-385B7D?style=plastic">
 </p>
 
-### Capabilities
-
-<p>
-  <img alt="Data Analysis" src="https://img.shields.io/badge/Data%20Analysis-6951A3?style=plastic">
-  <img alt="Data Engineering" src="https://img.shields.io/badge/Data%20Engineering-3C5C9E?style=plastic">
-  <img alt="BI" src="https://img.shields.io/badge/BI-147568?style=plastic">
-  <img alt="DevOps" src="https://img.shields.io/badge/DevOps-4B5574?style=plastic">
-  <img alt="ML/DL" src="https://img.shields.io/badge/ML%2FDL-8A4075?style=plastic">
-</p>
-
-### Tools
+### Tracking & APIs
 
 <p>
   <img alt="Google Analytics 4" src="https://img.shields.io/badge/Google%20Analytics%204-E37400?style=plastic&amp;logo=googleanalytics&amp;logoColor=white">
   <img alt="Google Tag Manager" src="https://img.shields.io/badge/Google%20Tag%20Manager-246FDB?style=plastic&amp;logo=googletagmanager&amp;logoColor=white">
-  <img alt="BigQuery" src="https://img.shields.io/badge/BigQuery-669DF6?style=plastic&amp;logo=googlebigquery&amp;logoColor=white">
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=plastic&amp;logo=docker&amp;logoColor=white">
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=plastic&amp;logo=github&amp;logoColor=white">
+  <img alt="Media APIs" src="https://img.shields.io/badge/Media%20APIs-4B5574?style=plastic">
 </p>
 
-### Media APIs
+Media APIs: Meta, Google Ads, Kakao, TikTok, Naver.
+
+### Databases & Warehouses
 
 <p>
-  <img alt="Meta" src="https://img.shields.io/badge/Meta-0467DF?style=plastic&amp;logo=meta&amp;logoColor=white">
-  <img alt="Google Ads" src="https://img.shields.io/badge/Google%20Ads-4285F4?style=plastic&amp;logo=googleads&amp;logoColor=white">
-  <img alt="Kakao" src="https://img.shields.io/badge/Kakao-FFCD00?style=plastic&amp;logo=kakao&amp;logoColor=white">
-  <img alt="TikTok" src="https://img.shields.io/badge/TikTok-000000?style=plastic&amp;logo=tiktok&amp;logoColor=white">
-  <img alt="Naver" src="https://img.shields.io/badge/Naver-03C75A?style=plastic&amp;logo=naver&amp;logoColor=white">
+  <img alt="BigQuery" src="https://img.shields.io/badge/BigQuery-669DF6?style=plastic&amp;logo=googlebigquery&amp;logoColor=white">
+  <img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-4B5574?style=plastic">
+</p>
+
+### BI & Dashboards
+
+<p>
+  <img alt="Looker" src="https://img.shields.io/badge/Looker-4B5574?style=plastic">
+  <img alt="Plotly Dash" src="https://img.shields.io/badge/Plotly%20Dash-4B5574?style=plastic">
+  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-4B5574?style=plastic">
+</p>
+
+### Cloud & Deployment
+
+<p>
+  <img alt="Cloud Run" src="https://img.shields.io/badge/Cloud%20Run-4B5574?style=plastic">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=plastic&amp;logo=docker&amp;logoColor=white">
+</p>
+
+### Deep Learning
+
+<p>
+  <img alt="Computer Vision" src="https://img.shields.io/badge/Computer%20Vision-4B5574?style=plastic">
+  <img alt="Natural Language Processing" src="https://img.shields.io/badge/Natural%20Language%20Processing-4B5574?style=plastic">
 </p>
