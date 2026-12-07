@@ -31,7 +31,7 @@
   <sub><strong>Cloud &amp; Deployment</strong></sub><br>
   <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-6172FF?style=flat-square&amp;logo=docker&amp;logoColor=white">
-  <img alt="Cloud Run" src="https://img.shields.io/badge/Cloud%20Run-6B7280?style=flat-square">
+  <img alt="Google Cloud" src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&amp;logo=googlecloud&amp;logoColor=white">
 </p>
 
 <p>
