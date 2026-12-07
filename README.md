@@ -31,7 +31,7 @@ Media APIs: Meta, Google Ads, Kakao, TikTok, Naver.
 
 <p>
   <img alt="BigQuery" src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&amp;logo=googlebigquery&amp;logoColor=white">
-  <img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&amp;logo=duckdb&amp;logoColor=white">
+  <img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&amp;logo=duckdb&amp;logoColor=black">
 </p>
 
 ### BI & Dashboards
