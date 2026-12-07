@@ -1,13 +1,3 @@
-<p>
-  <a href="https://blog.naver.com/cathy-apiacere"><img alt="Blog" src="https://img.shields.io/badge/Blog-D50074?style=flat-square&amp;logo=naver&amp;logoColor=white"></a>
-  <a href="mailto:tjgml1343@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-C6352B?style=flat-square&amp;logo=gmail&amp;logoColor=white"></a>
-  <img alt="Portfolio (Coming soon)" src="https://img.shields.io/badge/Portfolio%20%28Coming%20soon%29-5C6778?style=flat-square">
-</p>
-
-Coming soon.
-
-<br>
-
 #### Languages
 
 <p>
