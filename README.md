@@ -13,6 +13,8 @@ Coming soon.
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white">
   <img alt="SQL" src="https://img.shields.io/badge/SQL-6B7280?style=flat-square">
+  <img alt="R" src="https://img.shields.io/badge/R-276DC3?style=flat-square&amp;logo=r&amp;logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=white">
 </p>
 
 #### Tracking & APIs
@@ -43,6 +45,7 @@ Coming soon.
 <p>
   <img alt="Cloud Run" src="https://img.shields.io/badge/Cloud%20Run-6B7280?style=flat-square">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-6172FF?style=flat-square&amp;logo=docker&amp;logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=white">
 </p>
 
 #### Deep Learning
