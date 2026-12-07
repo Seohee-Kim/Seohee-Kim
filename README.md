@@ -1,7 +1,3 @@
-<h1>
-  <img src="./assets/profile-header.svg" alt="Data &amp; Analytics Engineer" width="960">
-</h1>
-
 <p>
   <a href="https://blog.naver.com/cathy-apiacere"><img alt="Blog" height="29" src="https://img.shields.io/badge/Blog-3F305B?style=for-the-badge&amp;logo=naver&amp;logoColor=white"></a>
   <a href="mailto:tjgml1343@gmail.com"><img alt="Gmail" height="29" src="https://img.shields.io/badge/Gmail-3F305B?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
