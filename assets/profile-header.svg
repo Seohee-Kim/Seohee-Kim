@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="200" viewBox="0 0 960 200" role="img" aria-labelledby="title">
+  <title id="title">Data &amp; Analytics Engineer</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#19172B"/>
+      <stop offset="1" stop-color="#3F305B"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#F1E6FF" stroke-opacity=".13"/>
+    </pattern>
+    <clipPath id="frame"><rect width="960" height="200" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="200" fill="url(#background)"/>
+    <path d="M650 0H960V200H650Z" fill="url(#grid)"/>
+    <path d="M690 157 739 117 787 129 839 72 878 91 925 41" fill="none" stroke="#BD9DF7" stroke-width="2.5" opacity=".78"/>
+    <g fill="#F6D4B9">
+      <circle cx="739" cy="117" r="4"/><circle cx="839" cy="72" r="4"/><circle cx="925" cy="41" r="4"/>
+    </g>
+    <rect x="48" y="55" width="38" height="3" rx="1.5" fill="#F6D4B9"/>
+    <text x="48" y="121" fill="#FCF8FE" font-size="49" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-weight="700">Data &amp; Analytics Engineer</text>
+  </g>
+</svg>
